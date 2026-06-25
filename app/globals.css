@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', sans-serif;
+  background-color: #09090b;
+  color: #e5e7eb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: #040406;
+  color: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(124, 58, 237, 0.35);
+  color: #f8fafc;
+}
+
+#root,
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-image: radial-gradient(circle at top center, rgba(124, 58, 237, 0.08), transparent 25%), radial-gradient(circle at 20% 10%, rgba(79, 70, 229, 0.06), transparent 20%);
+}
+
+.section-title {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #a78bfa;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
